@@ -11,3 +11,4 @@ export default function JoinButton({ gameId }: { gameId: string }) {
     </button>
   )
 }
+
